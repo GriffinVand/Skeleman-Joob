@@ -1,0 +1,106 @@
+[
+	{
+		"file": "E:\\UnrealGames\\SkeleManJoob\\Source\\SkeleManJoob\\SkeleManJoob.Build.cs",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\UnrealGames\\SkeleManJoob\\.vscode\\compileCommands_Default\\SkeleManJoob.1.rsp"
+		],
+		"directory": "E:\\UE_5.5\\Engine\\Source"
+	},
+	{
+		"file": "E:\\UnrealGames\\SkeleManJoob\\Source\\SkeleManJoob\\SkeleManJoob.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\UnrealGames\\SkeleManJoob\\.vscode\\compileCommands_Default\\SkeleManJoob.1.rsp"
+		],
+		"directory": "E:\\UE_5.5\\Engine\\Source"
+	},
+	{
+		"file": "E:\\UnrealGames\\SkeleManJoob\\Source\\SkeleManJoob\\SkeleManJoob.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\UnrealGames\\SkeleManJoob\\.vscode\\compileCommands_Default\\SkeleManJoob.1.rsp"
+		],
+		"directory": "E:\\UE_5.5\\Engine\\Source"
+	},
+	{
+		"file": "E:\\UnrealGames\\SkeleManJoob\\Source\\SkeleManJoob\\SkeleManJoobCharacter.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\UnrealGames\\SkeleManJoob\\.vscode\\compileCommands_Default\\SkeleManJoob.1.rsp"
+		],
+		"directory": "E:\\UE_5.5\\Engine\\Source"
+	},
+	{
+		"file": "E:\\UnrealGames\\SkeleManJoob\\Source\\SkeleManJoob\\SkeleManJoobCharacter.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\UnrealGames\\SkeleManJoob\\.vscode\\compileCommands_Default\\SkeleManJoob.1.rsp"
+		],
+		"directory": "E:\\UE_5.5\\Engine\\Source"
+	},
+	{
+		"file": "E:\\UnrealGames\\SkeleManJoob\\Source\\SkeleManJoob\\SkeleManJoobGameMode.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\UnrealGames\\SkeleManJoob\\.vscode\\compileCommands_Default\\SkeleManJoob.1.rsp"
+		],
+		"directory": "E:\\UE_5.5\\Engine\\Source"
+	},
+	{
+		"file": "E:\\UnrealGames\\SkeleManJoob\\Source\\SkeleManJoob\\SkeleManJoobGameMode.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\UnrealGames\\SkeleManJoob\\.vscode\\compileCommands_Default\\SkeleManJoob.1.rsp"
+		],
+		"directory": "E:\\UE_5.5\\Engine\\Source"
+	},
+	{
+		"file": "E:\\UnrealGames\\SkeleManJoob\\Source\\SkeleManJoob\\SkeleManJoobPickUpComponent.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\UnrealGames\\SkeleManJoob\\.vscode\\compileCommands_Default\\SkeleManJoob.1.rsp"
+		],
+		"directory": "E:\\UE_5.5\\Engine\\Source"
+	},
+	{
+		"file": "E:\\UnrealGames\\SkeleManJoob\\Source\\SkeleManJoob\\SkeleManJoobPickUpComponent.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\UnrealGames\\SkeleManJoob\\.vscode\\compileCommands_Default\\SkeleManJoob.1.rsp"
+		],
+		"directory": "E:\\UE_5.5\\Engine\\Source"
+	},
+	{
+		"file": "E:\\UnrealGames\\SkeleManJoob\\Source\\SkeleManJoob\\SkeleManJoobProjectile.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\UnrealGames\\SkeleManJoob\\.vscode\\compileCommands_Default\\SkeleManJoob.1.rsp"
+		],
+		"directory": "E:\\UE_5.5\\Engine\\Source"
+	},
+	{
+		"file": "E:\\UnrealGames\\SkeleManJoob\\Source\\SkeleManJoob\\SkeleManJoobProjectile.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\UnrealGames\\SkeleManJoob\\.vscode\\compileCommands_Default\\SkeleManJoob.1.rsp"
+		],
+		"directory": "E:\\UE_5.5\\Engine\\Source"
+	},
+	{
+		"file": "E:\\UnrealGames\\SkeleManJoob\\Source\\SkeleManJoob\\SkeleManJoobWeaponComponent.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\UnrealGames\\SkeleManJoob\\.vscode\\compileCommands_Default\\SkeleManJoob.1.rsp"
+		],
+		"directory": "E:\\UE_5.5\\Engine\\Source"
+	},
+	{
+		"file": "E:\\UnrealGames\\SkeleManJoob\\Source\\SkeleManJoob\\SkeleManJoobWeaponComponent.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@E:\\UnrealGames\\SkeleManJoob\\.vscode\\compileCommands_Default\\SkeleManJoob.1.rsp"
+		],
+		"directory": "E:\\UE_5.5\\Engine\\Source"
+	}
+]
