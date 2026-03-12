@@ -1,0 +1,28 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\liznb\\onedrive\\documents\\github\\skeleman joob\\skelemanjoob\\intermediate\\build\\win64\\unrealeditor\\inc\\skelemanjoob\\uht\\skelemanjoobcharacter.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\liznb\\onedrive\\documents\\github\\skeleman joob\\skelemanjoob\\intermediate\\build\\win64\\x64\\skelemanjoobeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\liznb\\onedrive\\documents\\github\\skeleman joob\\skelemanjoob\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\skelemanjoob\\definitions.skelemanjoob.h",
+            "c:\\users\\liznb\\onedrive\\documents\\github\\skeleman joob\\skelemanjoob\\source\\skelemanjoob\\skelemanjoobcharacter.h",
+            "c:\\users\\liznb\\onedrive\\documents\\github\\skeleman joob\\skelemanjoob\\source\\skelemanjoob\\aspectinterface.h",
+            "c:\\users\\liznb\\onedrive\\documents\\github\\skeleman joob\\skelemanjoob\\source\\skelemanjoob\\aspectenums.h",
+            "c:\\users\\liznb\\onedrive\\documents\\github\\skeleman joob\\skelemanjoob\\intermediate\\build\\win64\\unrealeditor\\inc\\skelemanjoob\\uht\\aspectenums.generated.h",
+            "c:\\users\\liznb\\onedrive\\documents\\github\\skeleman joob\\skelemanjoob\\intermediate\\build\\win64\\unrealeditor\\inc\\skelemanjoob\\uht\\aspectinterface.generated.h",
+            "e:\\ue_5.5\\engine\\source\\runtime\\engine\\classes\\gameframework\\character.h",
+            "e:\\ue_5.5\\engine\\source\\runtime\\engine\\classes\\gameframework\\charactermovementreplication.h",
+            "e:\\ue_5.5\\engine\\source\\runtime\\net\\core\\public\\net\\core\\nettoken\\nettokenexportcontext.h",
+            "e:\\ue_5.5\\engine\\source\\runtime\\experimental\\iris\\core\\public\\iris\\serialization\\irisobjectreferencepackagemap.h",
+            "e:\\ue_5.5\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\iriscore\\uht\\irisobjectreferencepackagemap.generated.h",
+            "e:\\ue_5.5\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\charactermovementreplication.generated.h",
+            "e:\\ue_5.5\\engine\\source\\runtime\\engine\\classes\\gameframework\\rootmotionsource.h",
+            "e:\\ue_5.5\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\rootmotionsource.generated.h",
+            "e:\\ue_5.5\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\character.generated.h",
+            "c:\\users\\liznb\\onedrive\\documents\\github\\skeleman joob\\skelemanjoob\\intermediate\\build\\win64\\unrealeditor\\inc\\skelemanjoob\\uht\\skelemanjoobcharacter.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\liznb\\onedrive\\documents\\github\\skeleman joob\\skelemanjoob\\intermediate\\build\\win64\\unrealeditor\\inc\\skelemanjoob\\uht\\skeletonattacksinterface.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\liznb\\onedrive\\documents\\github\\skeleman joob\\skelemanjoob\\intermediate\\build\\win64\\x64\\skelemanjoobeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\liznb\\onedrive\\documents\\github\\skeleman joob\\skelemanjoob\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\skelemanjoob\\definitions.skelemanjoob.h",
+            "c:\\users\\liznb\\onedrive\\documents\\github\\skeleman joob\\skelemanjoob\\source\\skelemanjoob\\skeletonattacksinterface.h",
+            "c:\\users\\liznb\\onedrive\\documents\\github\\skeleman joob\\skelemanjoob\\intermediate\\build\\win64\\unrealeditor\\inc\\skelemanjoob\\uht\\skeletonattacksinterface.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\liznb\\onedrive\\documents\\github\\skeleman joob\\skelemanjoob\\intermediate\\build\\win64\\unrealeditor\\inc\\skelemanjoob\\uht\\bloodsense.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\liznb\\onedrive\\documents\\github\\skeleman joob\\skelemanjoob\\intermediate\\build\\win64\\x64\\skelemanjoobeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\liznb\\onedrive\\documents\\github\\skeleman joob\\skelemanjoob\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\skelemanjoob\\definitions.skelemanjoob.h",
+            "c:\\users\\liznb\\onedrive\\documents\\github\\skeleman joob\\skelemanjoob\\source\\skelemanjoob\\bloodsense.h",
+            "e:\\ue_5.5\\engine\\source\\runtime\\coreuobject\\public\\uobject\\noexporttypes.h",
+            "e:\\ue_5.5\\engine\\source\\runtime\\coreuobject\\public\\uobject\\propertyaccessutil.h",
+            "e:\\ue_5.5\\engine\\source\\runtime\\coreuobject\\public\\serialization\\testundeclaredscriptstructobjectreferences.h",
+            "e:\\ue_5.5\\engine\\source\\runtime\\core\\public\\math\\unitconversion.h",
+            "e:\\ue_5.5\\engine\\source\\runtime\\core\\public\\math\\unitconversion.inl",
+            "e:\\ue_5.5\\engine\\source\\runtime\\core\\public\\internationalization\\polyglottextdata.h",
+            "c:\\users\\liznb\\onedrive\\documents\\github\\skeleman joob\\skelemanjoob\\intermediate\\build\\win64\\unrealeditor\\inc\\skelemanjoob\\uht\\bloodsense.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

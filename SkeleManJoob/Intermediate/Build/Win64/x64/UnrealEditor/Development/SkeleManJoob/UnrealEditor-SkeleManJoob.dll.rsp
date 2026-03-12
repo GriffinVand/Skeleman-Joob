@@ -1,0 +1,115 @@
+/MANIFEST:EMBED
+/MANIFESTINPUT:"..\Build\Windows\Resources\Default-Win64.manifest"
+/NOLOGO
+/DEBUG:FULL
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/FIXED:No
+/NXCOMPAT
+/STACK:12000000
+/DELAY:UNLOAD
+/DLL
+/PDBALTPATH:%_PDB%
+/d2:-ExtendedWarningInfo
+/OPT:NOREF
+/OPT:NOICF
+/INCREMENTAL:NO
+/ignore:4199
+/ignore:4099
+/ALTERNATENAME:__imp___std_init_once_begin_initialize=__imp_InitOnceBeginInitialize
+/ALTERNATENAME:__imp___std_init_once_complete=__imp_InitOnceComplete
+/DELAYLOAD:"d3d12.dll"
+/DELAYLOAD:"DBGHELP.DLL"
+/LIBPATH:"C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.38.33130\lib\x64"
+/LIBPATH:"C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\ucrt\x64"
+/LIBPATH:"C:\Program Files (x86)\Windows Kits\10\lib\10.0.22621.0\um\x64"
+/NODEFAULTLIB:"LIBCMT"
+/NODEFAULTLIB:"LIBCPMT"
+/NODEFAULTLIB:"LIBCMTD"
+/NODEFAULTLIB:"LIBCPMTD"
+/NODEFAULTLIB:"MSVCRTD"
+/NODEFAULTLIB:"MSVCPRTD"
+/NODEFAULTLIB:"LIBC"
+/NODEFAULTLIB:"LIBCP"
+/NODEFAULTLIB:"LIBCD"
+/NODEFAULTLIB:"LIBCPD"
+/FUNCTIONPADMIN:6
+/NOIMPLIB
+/NATVIS:"..\Plugins\FX\Niagara\Intermediate\Build\Win64\x64\UnrealEditor\Development\Niagara\Niagara.natvis"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\SkeleManJoobEditor\Development\UnrealEd\SharedPCH.UnrealEd.Project.ValApi.Cpp20.h.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\Module.SkeleManJoob.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\PerModuleInline.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\AdvancedFSM.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\AspectEnums.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\AspectInterface.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\AttackState.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\BaseEnemy.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\BaseEnemyAIController.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\BerserkState.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\BloodSense.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\BuffingState.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\CallingState.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\ChaseState.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\DeadState.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\FireBall_Projectile.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\FSMEnums.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\FSMState.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\GoblinScolarEnemy.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\HealState.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\PatrolState.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\ProwlerEnemy.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\RespondToCallState.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\Sense.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\SkeleManGoobEventManager.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\SkeleManJoob.init.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\SkeleManJoobCharacter.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\SkeleManJoobGameMode.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\SkeleManJoobPickUpComponent.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\SkeleManJoobProjectile.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\SkeleManJoobWeaponComponent.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\SkeletonAttacksInterface.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\SkeletonMageEnemy.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\SkeletonMeleeEnemy.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\Talking.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\TouchSense.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\VisionSense.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\WizardNPC.gen.cpp.obj"
+"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Intermediate\Build\Win64\x64\UnrealEditor\Development\SkeleManJoob\Default.rc2.res"
+"..\Intermediate\Build\Win64\x64\UnrealEditor\Development\CoreUObject\UnrealEditor-CoreUObject.lib"
+"..\Intermediate\Build\Win64\x64\UnrealEditor\Development\Engine\UnrealEditor-Engine.lib"
+"..\Intermediate\Build\Win64\x64\UnrealEditor\Development\AIModule\UnrealEditor-AIModule.lib"
+"..\Intermediate\Build\Win64\x64\UnrealEditor\Development\Core\UnrealEditor-Core.lib"
+"..\Intermediate\Build\Win64\x64\UnrealEditor\Development\InputCore\UnrealEditor-InputCore.lib"
+"..\Plugins\EnhancedInput\Intermediate\Build\Win64\x64\UnrealEditor\Development\EnhancedInput\UnrealEditor-EnhancedInput.lib"
+"..\Intermediate\Build\Win64\x64\UnrealEditor\Development\GameplayTasks\UnrealEditor-GameplayTasks.lib"
+"..\Intermediate\Build\Win64\x64\UnrealEditor\Development\NavigationSystem\UnrealEditor-NavigationSystem.lib"
+"..\Plugins\FX\Niagara\Intermediate\Build\Win64\x64\UnrealEditor\Development\Niagara\UnrealEditor-Niagara.lib"
+"delayimp.lib"
+"wininet.lib"
+"rpcrt4.lib"
+"ws2_32.lib"
+"dbghelp.lib"
+"comctl32.lib"
+"Winmm.lib"
+"kernel32.lib"
+"user32.lib"
+"gdi32.lib"
+"winspool.lib"
+"comdlg32.lib"
+"advapi32.lib"
+"shell32.lib"
+"ole32.lib"
+"oleaut32.lib"
+"uuid.lib"
+"odbc32.lib"
+"odbccp32.lib"
+"netapi32.lib"
+"iphlpapi.lib"
+"setupapi.lib"
+"synchronization.lib"
+"dwmapi.lib"
+"imm32.lib"
+/OUT:"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Binaries\Win64\UnrealEditor-SkeleManJoob.dll"
+/PDB:"C:\Users\liznb\OneDrive\Documents\Github\Skeleman Joob\SkeleManJoob\Binaries\Win64\UnrealEditor-SkeleManJoob.pdb"
+/ignore:4078
